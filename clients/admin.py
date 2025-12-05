@@ -1,3 +1,6 @@
 from django.contrib import admin
+from .models import ApteraCategory, Aptera, Client
 
-# Register your models here.
+admin.site.register(ApteraCategory)
+admin.site.register(Aptera)
+admin.site.register(Client)
